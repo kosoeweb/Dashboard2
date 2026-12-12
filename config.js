@@ -2,9 +2,9 @@
    1. DEPLOYMENT CONFIGURATION (Replace this file on GitHub Pages to update)
    ============================================================================ */
 const APP_CONFIG = {
-    DEFAULT_WEB_APP_URL: "",
-    DEFAULT_BRAND_LOGO_URL: "",
-    DEFAULT_DASHBOARD_PASSWORD: "ut2026"
+    DEFAULT_WEB_APP_URL: "https://script.google.com/macros/s/AKfycbwYeEdlag147jht1CE43MOrpjoIu_sw-28SUhAgLuCVaGVtO6w5lI5__zTTJ8B4Ld1CsA/exec",
+    DEFAULT_BRAND_LOGO_URL: "https://drive.google.com/file/d/1dUdfWTXCazcaW4o3Vhm_M0_-KBIwxhnl/view?usp=drive_link",
+    DEFAULT_DASHBOARD_PASSWORD: "110998"
 };
 
 const STORAGE_KEYS = {
